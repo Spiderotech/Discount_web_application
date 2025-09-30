@@ -1,0 +1,12 @@
+export{default as Homepage}from './Adminhomepage'
+export{default as Cardpage }from "./Cardoptiondetailpage"
+export{default as  Sellercreation}from "./Createsellerpage"
+export{default as Deleteduser }from "./Deletedaccountspage"
+export{default as Loginpage}from "./Loginpage"
+export{default as Productcreation}from "./Productcreationpage"
+export{default as Productdetails }from "./Productdetailpage"
+export{default as Promocodepage }from "./Promocodedetailspage"
+export{default as Redirectiondetails }from "./Redirectiondetails"
+export{default as Sellerdetails }from "./Sellerdetailpage"
+export{default as Userdetailpage }from "./Userdetailspage"
+export{default as Userlistpage }from "./Userlistpage"
